@@ -1,0 +1,108 @@
+/* Quiet Luxury (Branddesign 09.12.2026): Noir, Espresso, Champagner, Creme */
+:root{
+  --noir:#15110D; --espresso:#2A211B; --mokka:#5A4636; --taupe:#9A8878;
+  --champ:#D8C29D; --creme:#F3ECE2; --lippe:#7A2E33;
+  --bodoni:"Bodoni Moda",Georgia,serif;
+  --corm:"Cormorant Garamond",Georgia,serif;
+  --mont:"Montserrat",Helvetica,Arial,sans-serif;
+  --hand:"Mrs Saint Delafield",cursive;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--noir);color:var(--creme);font-family:var(--corm);font-size:21px;line-height:1.6;-webkit-font-smoothing:antialiased}
+a{color:var(--champ)}
+.wrap{max-width:1080px;margin:0 auto;padding:0 24px}
+.schmal{max-width:680px}
+.mitte{text-align:center}
+
+section{padding:88px 0}
+section.dunkel{background:var(--espresso)}
+
+.kicker{font-family:var(--mont);font-weight:300;font-size:12px;letter-spacing:.35em;text-transform:uppercase;color:var(--taupe);margin-bottom:22px}
+h1,h2{font-weight:300}
+h1{font-family:var(--bodoni);font-weight:400;font-size:clamp(44px,11vw,92px);letter-spacing:.04em;text-transform:uppercase;line-height:1.05}
+h2{font-family:var(--corm);font-size:clamp(32px,6vw,46px);line-height:1.2;margin-bottom:28px}
+h2 em,h1 em,.unter em{font-style:italic;color:var(--champ)}
+.unter{font-family:var(--corm);font-weight:300;font-size:clamp(26px,5vw,36px);margin-top:14px}
+.hand{font-family:var(--hand);color:var(--champ);font-size:clamp(46px,9vw,72px);line-height:1;display:block;margin:6px 0 4px}
+p{margin-bottom:20px}
+.strich{width:64px;height:1px;background:var(--champ);margin:32px auto}
+
+/* Hero: Kerzenlicht-Schimmer auf Noir */
+.hero{min-height:92vh;display:flex;align-items:center;text-align:center;padding:96px 0 72px;
+  background:radial-gradient(ellipse 60% 45% at 50% 38%,rgba(216,194,157,.16),transparent 70%),var(--noir)}
+.hero .text{max-width:640px;margin:0 auto}
+.hero p{color:#E6DCCD}
+.logo-oben{width:72px;margin:0 auto 40px;display:block;opacity:.9}
+
+.btn{display:inline-block;background:var(--lippe);color:var(--creme);text-decoration:none;font-family:var(--mont);font-weight:400;font-size:13px;letter-spacing:.22em;text-transform:uppercase;padding:18px 34px;border-radius:2px;transition:background .2s}
+.btn:hover{background:#8F383E}
+.cta{margin-top:34px}
+
+/* Hero mit Mood-Foto (Kerze, Tee, Palo Santo, Julia 09.12.): Handy Foto oben, Desktop Foto rechts mit Verlauf */
+.hero-foto{position:relative;flex-direction:column;padding-top:0;background:var(--noir);min-height:auto}
+.hero-bild{width:100%;aspect-ratio:4/3;background:url(img/mood-hero.jpg) 62% center/cover no-repeat;filter:sepia(.25) brightness(.82);
+  -webkit-mask-image:linear-gradient(to bottom,#000 60%,transparent);mask-image:linear-gradient(to bottom,#000 60%,transparent)}
+.hero-foto .wrap{position:relative;margin-top:-40px}
+.hero-foto .logo-oben{display:none}
+@media(min-width:900px){
+  .hero-foto{flex-direction:row;min-height:88vh;padding:0}
+  .hero-bild{position:absolute;inset:0 0 0 38%;width:auto;aspect-ratio:auto;background-position:center;
+    -webkit-mask-image:linear-gradient(to right,transparent,#000 35%);mask-image:linear-gradient(to right,transparent,#000 35%)}
+  .hero-foto .wrap{margin:0 auto;width:100%;padding:96px 24px}
+  .hero-foto .text{margin:0;max-width:520px;text-align:left}
+  .hero-foto .strich{margin-left:0}
+}
+
+/* Ritual in drei Schritten */
+.schritte{display:grid;gap:22px;margin-top:44px;text-align:left}
+.schritt{border-top:1px solid rgba(216,194,157,.45);padding-top:22px}
+.schritt .nr{font-family:var(--bodoni);font-size:40px;color:var(--champ);line-height:1;margin-bottom:10px}
+.schritt h3{font-family:var(--mont);font-weight:400;font-size:12px;letter-spacing:.3em;text-transform:uppercase;color:var(--taupe);margin-bottom:12px}
+@media(min-width:820px){.schritte{grid-template-columns:repeat(3,1fr);gap:40px}}
+
+.zitat{font-family:var(--corm);font-style:italic;font-size:clamp(26px,4.5vw,34px);line-height:1.35;color:var(--champ);margin-top:36px}
+
+/* Preis */
+.preis{border:1px solid rgba(216,194,157,.5);padding:48px 28px;max-width:560px;margin:40px auto 0;text-align:center;background:rgba(21,17,13,.35)}
+.preis .betrag{font-family:var(--bodoni);font-size:64px;color:var(--creme);line-height:1;margin:14px 0 8px}
+.preis .klein{font-family:var(--mont);font-weight:300;font-size:12px;letter-spacing:.25em;text-transform:uppercase;color:var(--taupe)}
+.preis ul{list-style:none;margin:28px 0;text-align:left}
+.preis li{padding:12px 0 12px 26px;border-bottom:1px solid rgba(216,194,157,.18);position:relative;font-size:19px}
+.preis li:before{content:"";position:absolute;left:4px;top:24px;width:10px;height:1px;background:var(--champ)}
+.frist{font-family:var(--mont);font-weight:300;font-size:12px;letter-spacing:.25em;text-transform:uppercase;color:var(--champ);margin-top:22px}
+
+/* Fragen */
+details{border-bottom:1px solid rgba(216,194,157,.25);padding:20px 0}
+summary{cursor:pointer;list-style:none;font-size:23px;padding-right:32px;position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:4px;top:-2px;color:var(--champ);font-size:26px}
+details[open] summary:after{content:"−"}
+details p{margin:14px 0 4px;color:#E6DCCD}
+
+.gruss{font-family:var(--hand);color:var(--champ);font-size:44px;margin-top:30px}
+.ps{font-size:18px;color:var(--taupe);margin-top:34px}
+
+footer{text-align:center;padding:56px 20px 44px;border-top:1px solid rgba(216,194,157,.15);font-family:var(--mont);font-weight:300;font-size:12px;letter-spacing:.2em;text-transform:uppercase}
+footer img{width:120px;display:block;margin:0 auto 22px}
+footer a{color:var(--taupe);text-decoration:none}
+
+/* Rechtsseiten */
+.recht{max-width:720px;margin:0 auto;padding:64px 24px;font-size:19px}
+.recht h1{font-size:40px;margin:20px 0 30px;text-transform:none;font-family:var(--corm);font-weight:300}
+.recht h2{font-size:24px;margin:30px 0 10px}
+.recht .zurueck{font-family:var(--mont);font-size:12px;letter-spacing:.2em;text-transform:uppercase;text-decoration:none}
+.recht .klein{color:var(--taupe);font-size:16px}
+
+@media(max-width:600px){body{font-size:19px}section{padding:64px 0}.hero{min-height:auto;padding:72px 0 56px}}
+@media(max-width:600px){.hero.hero-foto{padding:0 0 56px}.hero-foto .wrap{margin-top:-16px}}
+@media(min-width:900px){.hero-bild{left:46%;background-position:30% center;-webkit-mask-image:linear-gradient(to right,transparent,#000 30%);mask-image:linear-gradient(to right,transparent,#000 30%)}.hero-foto .text{max-width:460px}}
+/* Logo im Hero-Foto (Julia 09.12.): Espresso auf der hellen Wand */
+.hero-bild{position:relative}
+.bild-logo{position:absolute;top:7%;left:50%;transform:translateX(-50%);width:110px;opacity:.85}
+@media(min-width:900px){.hero-bild{position:absolute}.bild-logo{top:9%;left:auto;right:7%;transform:none;width:130px}}
+@media(max-width:899px){.bild-logo{top:3%;width:72px}}
+/* Logo höher und größer (Julia 09.12.) */
+.bild-logo{top:1%;width:96px}
+@media(min-width:900px){.bild-logo{top:4%;width:170px}}
+@media(max-width:899px){.bild-logo{top:0;width:86px}}
